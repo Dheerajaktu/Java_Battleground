@@ -1,0 +1,50 @@
+package concurrency.correctness;
+
+import java.util.concurrent.locks.ReadWriteLock;
+import java.util.concurrent.locks.ReentrantReadWriteLock;
+
+public class ReadAndWriteLockDemo {
+    private static String product = "Apple";
+    private static final ReadWriteLock lock = new ReentrantReadWriteLock();
+
+    public static String getProduct() {
+        lock.readLock().lock();
+        try {
+            return product;
+        } finally {
+            lock.readLock().unlock();
+        }
+    }
+
+    public static void updateProduct(String newProduct) {
+        lock.writeLock().lock();
+        try {
+            product = newProduct;
+        } finally {
+            System.err.println("Updating Product name from " + product + " to " + newProduct + " via "
+                    + Thread.currentThread().getName());
+
+            lock.writeLock().unlock();
+            System.err.println("Updated Product name to " + newProduct + " via " + Thread.currentThread().getName());
+        }
+    }
+
+    public static void main(String[] args) {
+        Thread reader1 = new Thread(() -> System.err.println(getProduct() + " via " + Thread.currentThread().getName()),
+                "reader1");
+        Thread writer1 = new Thread(() -> updateProduct("Banana"), "writer1");
+        Thread reader2 = new Thread(() -> System.err.println(getProduct() + " via " + Thread.currentThread().getName()),
+                "reader2");
+        Thread writer2 = new Thread(() -> updateProduct("Kiwi"), "writer2");
+        Thread reader3 = new Thread(() -> System.err.println(getProduct() + " via " + Thread.currentThread().getName()),
+                "reader3");
+
+        reader1.start();
+        writer1.start();
+        reader2.start();
+
+        writer2.start();
+        reader3.start();
+    }
+
+}

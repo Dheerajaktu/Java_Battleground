@@ -18,7 +18,6 @@ class DemoEager {
         return instance;
     }
 }
-
 /* Lazy Initlization */
 class DemoLazy {
     private static DemoLazy instance = null;
@@ -33,13 +32,11 @@ class DemoLazy {
         return instance;
     }
 }
-
 /*
  * Followups
  * 1 - What if getInstance() method call by two thread at same time.
  * Answer - So handle this we can create thread safe singleton class
  */
-
 class ThreadSafeDemo {
     private static ThreadSafeDemo instance = null;
 
@@ -53,7 +50,6 @@ class ThreadSafeDemo {
         return instance;
     }
 }
-
 /* Double Checked Locking -- */
 
 class DoubleCheckedLockingDemo {
@@ -61,7 +57,6 @@ class DoubleCheckedLockingDemo {
 
     private DoubleCheckedLockingDemo() {
     };
-
     public static DoubleCheckedLockingDemo getInstance() {
 
         if (instance == null) {
@@ -74,7 +69,6 @@ class DoubleCheckedLockingDemo {
         return instance;
     }
 }
-
 /* Bil Pugh (Static Holder) */
 // Here - JVM class initialization guarantees thread safety.
 class ConfigManagerDemo {

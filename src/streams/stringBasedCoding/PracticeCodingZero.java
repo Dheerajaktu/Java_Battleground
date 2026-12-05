@@ -23,6 +23,7 @@ public class PracticeCodingZero {
     }
 
     // 1. Find the frequency of each character
+    // Revision Practice - done
     public static void solutionOne() {
         String str = "banana";
 
@@ -33,6 +34,7 @@ public class PracticeCodingZero {
     }
 
     // 2. Find the first non-repeating character
+    // Revision Practice - done
     public static void solutionTwo() {
         String str = "swiss";
 
@@ -46,6 +48,7 @@ public class PracticeCodingZero {
     }
 
     // 3. Find duplicate characters
+    // Revision Practice - done
     public static void solutionThree() {
         String str = "programming";
         Set<Character> seen = new HashSet<>();
@@ -59,6 +62,7 @@ public class PracticeCodingZero {
     }
 
     // 4. Remove duplicate characters
+    // Revision Practice - done
     public static void solutionFour() {
         String str = "programming";
         Set<Character> seen = new HashSet<>();

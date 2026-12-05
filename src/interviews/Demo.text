@@ -1,0 +1,80 @@
+#1 - React Topics 
+
+Class component vs functional component, prop drilling, keys 
+react fiber
+react virtual DOM and internal working
+react Virtual Table rendering
+react main imports hooks and their use case - useMemo, useCallback, etc..
+react basic component life cycle + a complete program where call API and maintain state and redering
+react error boundaries
+react performance optimisation techinque like - lazy loading, reducer bundle size, rendering, etc.
+react scenario based in Qts, like rendering child then parent is also re-rendering everyting and similear questions.
+
+react context APIs vs redux
+redux vs redux toolkit 
+redux middlewares
+redux core priciples
+redux RTK
+redux logging and managing states
+react CSR & SSR
+-----------------------------------------------------------
+
+#2 - Java Topics
+
+1 - Collections(Arraylist, Linkedlist, HashMap and ConcurrentHashMap, TreeSet, HashSet, LinkedHashSet)
+2 - Multithreading (thrading, Modern Locking, like CAS, Atomic Integers, Optimistic/Pessimetics Locking, Race Condition, deadlock)
+3 - Asynchronous (ExecutorService, Futures, Completablefuture, ForkAndJoin, Parallelism in Java)
+4 - Java 8 + features (Streams & parallel streams, Lambda, Records, POJO, Sealed classes, Virtual Threads, etc)
+5 - Memoary (Modern Java Memoary Management, Stravation, Heap logs, thread logs, GC pausing & algo)
+6 - Oops (SOLID priciples, Oops concepts, CAP theorem)
+7 - performance management
+
+
+#3 - Spring boot Topics & Security, Hibernate JPA
+1 - Auto configuraiton, Dependency Injection
+2 - Main main annotations
+3 - Exception Handling & Global Exception
+4 - configuraiton files management 
+5 - API Security & JWT & Rate Limit
+6 - Filtes, Interceptors, AOPs
+7 - Transcational and internal working & thread isolations and proppgations
+8 - Caching in Hibernate
+9 - N+1 & Dirty read issue in hibernate
+10 - scenario based like reduce applicaiton loading/starting time and related
+
+
+#4 - DB MYSQL
+1 - Locking
+2 - Main main queries
+3 - ACID, 
+4 - Indexes, Query optimisation
+5 - Sharding
+6 - scenario based
+
+#5 - Build management, Docker, CICD & K8
+1 - Mavent life cycles and commands use case
+2 - in depth understanding of POM.xml file
+3 - making .jar file 
+4 - create iamge from applicaiton code
+5 - deploy image 
+6 - basic knowledge of CICD & jenkins
+7 - basic knowledge of kubernate(k8)
+
+
+#6 - Microservices
+1 - monolothic vs Microservices
+2 - Microservices design patterns (API Gateway, Saga, Circut breaker, resilence4j)
+3 - logging
+4 - scenario based questions
+5 - trace end to end applicaiton
+
+
+#6 - Some most import 
+1 - codign questions on java Streams (array & string)
+2 - how you will debugs a end to end applicaiton
+3 - code review
+4 - applicaiton performance management 
+
+
+
+

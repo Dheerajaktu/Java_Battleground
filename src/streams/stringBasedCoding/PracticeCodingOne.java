@@ -24,6 +24,7 @@ public class PracticeCodingOne {
      */
 
     // 6. Check whether two Strings are anagrams
+    //Revision Practice: Done
     public static void solutionSix() {
         String s1 = "listen";
         String s2 = "silent";

@@ -125,6 +125,12 @@ public class PracticeCodingThree {
         print("8: solutionEight", res);
     }
 
+    // 8-B :: Find first non-repeated character in the string
+    public static void solutionEightB() {
+        String str = "chamanjikichammach";
+        
+    }
+
     // 9. Find the longest word in a String
     public static void solutionNine() {
         String str = "you can find jdk28 new feartures here https://openjdk.org/projects/jdk/28/";
